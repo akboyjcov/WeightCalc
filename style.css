@@ -687,3 +687,307 @@ body {
 #homePage {
     margin: 0 !important;
 }
+
+/* Мобильная адаптация для главной страницы */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.5rem !important;
+        margin-bottom: 0.8rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.3rem !important;
+        margin-bottom: 1.5rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem !important;
+        padding: 0 1rem;
+        line-height: 1.6;
+    }
+    
+    .hero-section {
+        background-position: center 30%;
+        padding: 1rem;
+    }
+    
+    .cta-button {
+        padding: 14px 30px;
+        font-size: 1.1rem;
+    }
+    
+    .scroll-indicator {
+        bottom: 20px;
+    }
+    
+    .scroll-arrow {
+        width: 25px;
+        height: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 2rem !important;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem !important;
+    }
+    
+    .hero-description {
+        font-size: 0.9rem !important;
+        padding: 0;
+    }
+    
+    .cta-button {
+        padding: 12px 25px;
+        font-size: 1rem;
+        width: 100%;
+        max-width: 280px;
+    }
+}
+
+/* Мобильная адаптация калькулятора */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+        margin: 10px auto;
+    }
+    
+    header {
+        padding: 1.5rem 1rem;
+    }
+    
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .back-btn {
+        position: relative;
+        left: 0;
+        top: 0;
+        margin-bottom: 15px;
+        padding: 8px 16px;
+    }
+    
+    /* Форма ввода */
+    .input-section {
+        padding: 1.5rem;
+    }
+    
+    .input-row {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .input-group {
+        margin-bottom: 1rem;
+    }
+    
+    input {
+        padding: 12px;
+        font-size: 1rem;
+    }
+    
+    /* Карточки статистики */
+    .stats-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+    
+    .card {
+        padding: 1.5rem;
+    }
+    
+    .card p {
+        font-size: 1.8rem;
+    }
+    
+    .card h3 {
+        font-size: 1rem;
+    }
+    
+    /* Таблица истории */
+    .history-section {
+        padding: 1rem;
+        overflow-x: auto;
+    }
+    
+    table {
+        font-size: 0.8rem;
+        min-width: 500px;
+    }
+    
+    th, td {
+        padding: 0.8rem;
+    }
+    
+    .delete-btn {
+        padding: 0.5rem 0.8rem;
+        font-size: 0.8rem;
+    }
+    
+    h2 {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .stats-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .card {
+        padding: 1.2rem;
+    }
+    
+    .card p {
+        font-size: 2rem;
+    }
+    
+    header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .input-section,
+    .history-section {
+        padding: 1rem;
+    }
+    
+    button {
+        padding: 12px 20px;
+        font-size: 1rem;
+        width: 100%;
+    }
+    
+    /* Скрываем номер подхода на очень маленьких экранах */
+    th:nth-child(1), 
+    td:nth-child(1) {
+        display: none;
+    }
+}
+
+/* Адаптация информационной секции */
+@media (max-width: 768px) {
+    .info-section {
+        padding: 60px 1.5rem;
+    }
+    
+    .info-content h2 {
+        font-size: 2rem;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin: 2rem 0;
+    }
+    
+    .feature-card {
+        padding: 1.5rem;
+    }
+    
+    .feature-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .cta-bottom .cta-button {
+        margin: 0.5rem;
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .info-content h2 {
+        font-size: 1.8rem;
+    }
+    
+    .feature-card {
+        padding: 1.2rem;
+    }
+    
+    .info-section {
+        padding: 40px 1rem;
+    }
+}
+
+/* Общие мобильные улучшения */
+@media (max-width: 768px) {
+    /* Улучшаем touch targets */
+    button, 
+    .delete-btn, 
+    .cta-button {
+        min-height: 44px; /* Минимальный размер для касания */
+    }
+    
+    /* Увеличиваем область клика для чекбоксов */
+    input[type="number"] {
+        min-height: 44px;
+    }
+    
+    /* Убираем горизонтальный скролл */
+    body {
+        overflow-x: hidden;
+    }
+    
+    /* Улучшаем читаемость текста */
+    body {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+}
+
+/* Портретная ориентация */
+@media (max-width: 768px) and (orientation: portrait) {
+    .hero-section {
+        height: 100vh;
+        min-height: 600px;
+    }
+}
+
+/* Ландшафтная ориентация */
+@media (max-width: 768px) and (orientation: landscape) {
+    .hero-content {
+        transform: scale(0.9);
+    }
+    
+    .hero-section {
+        height: auto;
+        min-height: 100vh;
+    }
+}
+
+/* Горизонтальный скролл для таблицы */
+.history-section {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Минимальная ширина для таблицы */
+#historyTable {
+    min-width: 500px;
+}
+
+/* Скрываем менее важные колонки на мобильных */
+@media (max-width: 600px) {
+    th:nth-child(1), 
+    td:nth-child(1) {
+        display: none;
+    }
+    
+    #historyTable {
+        min-width: 400px;
+    }
+}
+
+@media (max-width: 400px) {
+    th:nth-child(4),
+    td:nth-child(4) {
+        display: none;
+    }
+    
+    #historyTable {
+        min-width: 300px;
+    }
+}
