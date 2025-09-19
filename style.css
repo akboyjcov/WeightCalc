@@ -990,4 +990,62 @@ body {
     #historyTable {
         min-width: 300px;
     }
+
+}
+
+/* Добавьте в конец style.css */
+
+/* Мобильная адаптация для hero section */
+@media (max-width: 768px) {
+    .hero-section {
+        background: 
+            linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)),
+            url('eleiko_pic.jpeg') center center / contain no-repeat;
+        background-attachment: scroll;
+        height: 100vh;
+        min-height: 100vh;
+    }
+    
+    .hero-content {
+        background: rgba(0, 0, 0, 0.6);
+        padding: 2rem 1rem;
+        border-radius: 15px;
+        backdrop-filter: blur(10px);
+        margin: 0 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section {
+        background: 
+            linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.9)),
+            url('eleiko_pic.jpeg') center center / cover no-repeat;
+    }
+    
+    .hero-content {
+        margin: 0 0.5rem;
+        padding: 1.5rem 1rem;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem !important;
+        line-height: 1.2;
+    }
+}
+
+/* Для ландшафтной ориентации на мобильных */
+@media (max-width: 768px) and (orientation: landscape) {
+    .hero-section {
+        background: 
+            linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)),
+            url('eleiko_pic.jpeg') center 30% / cover no-repeat;
+        height: auto;
+        min-height: 100vh;
+        padding: 2rem 0;
+    }
+    
+    .hero-content {
+        transform: scale(0.9);
+        margin-top: 2rem;
+    }
 }
