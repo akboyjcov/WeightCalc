@@ -652,7 +652,7 @@ textarea,
     color: rgba(255, 255, 255, 0.6);
 }
 
-/* Убираем стрелочки у числовых полей ввода */
+
 input[type="number"] {
     -moz-appearance: textfield;
 }
@@ -663,17 +663,17 @@ input[type="number"]::-webkit-inner-spin-button {
     margin: 0;
 }
 
-/* Для Firefox */
+
 input[type="number"] {
     -moz-appearance: textfield;
 }
 
-/* Для других браузеров */
+
 input[type="number"] {
     appearance: textfield;
 }
 
-/* Убираем все возможные отступы */
+
 .info-section {
     margin: 0 !important;
     padding: 100px 2rem !important;
@@ -688,7 +688,6 @@ body {
     margin: 0 !important;
 }
 
-/* Мобильная адаптация для главной страницы */
 @media (max-width: 768px) {
     .hero-content h1 {
         font-size: 2.5rem !important;
@@ -748,7 +747,6 @@ body {
     }
 }
 
-/* Мобильная адаптация калькулятора */
 @media (max-width: 768px) {
     .container {
         padding: 15px;
@@ -790,7 +788,6 @@ body {
         font-size: 1rem;
     }
     
-    /* Карточки статистики */
     .stats-cards {
         grid-template-columns: repeat(2, 1fr);
         gap: 1rem;
@@ -808,7 +805,6 @@ body {
         font-size: 1rem;
     }
     
-    /* Таблица истории */
     .history-section {
         padding: 1rem;
         overflow-x: auto;
@@ -861,14 +857,12 @@ body {
         width: 100%;
     }
     
-    /* Скрываем номер подхода на очень маленьких экранах */
     th:nth-child(1), 
     td:nth-child(1) {
         display: none;
     }
 }
 
-/* Адаптация информационной секции */
 @media (max-width: 768px) {
     .info-section {
         padding: 60px 1.5rem;
@@ -912,33 +906,27 @@ body {
     }
 }
 
-/* Общие мобильные улучшения */
 @media (max-width: 768px) {
-    /* Улучшаем touch targets */
     button, 
     .delete-btn, 
     .cta-button {
-        min-height: 44px; /* Минимальный размер для касания */
+        min-height: 44px;
     }
     
-    /* Увеличиваем область клика для чекбоксов */
     input[type="number"] {
         min-height: 44px;
     }
     
-    /* Убираем горизонтальный скролл */
     body {
         overflow-x: hidden;
     }
     
-    /* Улучшаем читаемость текста */
     body {
         font-size: 14px;
         line-height: 1.5;
     }
 }
 
-/* Портретная ориентация */
 @media (max-width: 768px) and (orientation: portrait) {
     .hero-section {
         height: 100vh;
@@ -946,7 +934,6 @@ body {
     }
 }
 
-/* Ландшафтная ориентация */
 @media (max-width: 768px) and (orientation: landscape) {
     .hero-content {
         transform: scale(0.9);
@@ -958,18 +945,15 @@ body {
     }
 }
 
-/* Горизонтальный скролл для таблицы */
 .history-section {
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
 }
 
-/* Минимальная ширина для таблицы */
 #historyTable {
     min-width: 500px;
 }
 
-/* Скрываем менее важные колонки на мобильных */
 @media (max-width: 600px) {
     th:nth-child(1), 
     td:nth-child(1) {
@@ -993,9 +977,6 @@ body {
 
 }
 
-/* Добавьте в конец style.css */
-
-/* Мобильная адаптация для hero section */
 @media (max-width: 768px) {
     .hero-section {
         background: 
@@ -1033,7 +1014,6 @@ body {
     }
 }
 
-/* Для ландшафтной ориентации на мобильных */
 @media (max-width: 768px) and (orientation: landscape) {
     .hero-section {
         background: 
